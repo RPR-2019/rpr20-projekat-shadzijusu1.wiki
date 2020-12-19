@@ -1,6 +1,6 @@
 Poštovani,
 
-Nadam se da ste dobro i zdravo tokom ovog izazovng perioda. Moje ime je Selma Hadžijusufović, te radim na poziciji Project Managera u firmi CRMish. 
+Nadam se da ste dobro i zdravo tokom ovog izazovnog perioda. Moje ime je Selma Hadžijusufović, te radim na poziciji Project Managera u firmi CRMish. 
 Primili smo Vaš upit za razvoj Customer Relationship Management software-a (CRM). Ovim putem želim da prodiskutujemo detalje, saznam nešto više o vašem biznisu i ciljevima koje želite ostvariti našim produktom, kako bismo za vašu firmu napravili što korisniniji i presonalizovaniji CRM. Ispod se nalazi lista pitanja na koje Vas molim da mi odgovorite. 
 
 1.	Čime se bavi Vaša firma? Da li možete reći ime i boje sa loga firme kako bismo CRM personalizirali u skladu sa Vašim brendom? 
