@@ -58,7 +58,7 @@ Nadam se da ste i Vi dobro i zdravo u ovom periodu, baš kao i mi. U nastavku ć
 * Uvid u bazu klijenata sa historijskim podacima poput datum aktivacije, status klijenta, menadžer klijenta, posljednji datum kontaktiranja klijenta i slično.
 * Lakša komunikacija sa klijentom kroz CRM – slanje e-maila direktno kroz CRM  i uvid u cijelu komunikaciju sa klijentom u CRM-u.
 * Spisak taskova koje treba korisnik da izvrši prema klijentu ( slično 4. stavci). Task se može čekirati nakon što je završen i treba da sadrži opis taska, naziv taska te datum do kada se treba završiti. Taskove može dodijeliti nadređeni uposleniku ili ih uposlenik može sam sebi dodati. 
-* 6. i 7. stavku također treba realizovati.
+* VI i VII stavku također treba realizovati.
 * Klijenti sa kojima završimo saradnju treba da se pohrane u tabelu arhiviranih klijenata, kako bi u budućnosti lako mogli pristupiti njihovim podacima za potrebu nove saradnje.
 
 Nadam se da su moji odgovori bili konkretni i dovoljno detaljni. Radujem se našem zajedničkom projektu.
